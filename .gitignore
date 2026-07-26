@@ -1,0 +1,26 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Large original stock-level data
+data/raw/*/*_raw_data.csv
+
+# Temporary processing files
+data/raw/*/monthly_check/
+**/_temp/
+*.sqlite
+*.sqlite3
+*.log
