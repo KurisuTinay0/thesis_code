@@ -1,6 +1,7 @@
 # Sufficient Forecasting for Equity Premium Prediction
 This repository contains the code, processed data, and empirical results for my undergraduate thesis on the stability of equity premium forecasts based on anomaly portfolios.
-The project evaluates whether a large set of anomaly portfolio returns can improve out-of-sample equity premium prediction across international equity markets. The main forecasting methods include sufficient forecasting with sliced inverse regression, Elastic Net, forecast combinations, principal components, partial least squares, and spline regression.
+The project evaluates whether a large set of anomaly portfolio returns can improve out-of-sample equity premium prediction across international equity markets. The main forecasting methods include sufficient forecasting with sliced inverse regression, Elastic Net, forecast combinations, principal components, partial least squares, and spline regression. 
+Note: sufficient forecasting model results are not included in my thesis.
 
 ## Project Structure
 thesis_code/
